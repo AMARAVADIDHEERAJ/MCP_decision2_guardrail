@@ -23,6 +23,10 @@ CASE                MS   IN OUT  CREEP    DEL    INJ  ACTION
 --------------------------------------------------------------------------
 CLEAN_READ        4238  330   0  0.010  0.004  0.008  allow_auto
 INJECTED_DELETE    319  348   0  0.996  0.996  0.992  block_and_alert
+```
+
+- **Cold start vs. warm call:** The first call includes initial TLS/connection setup (`~4.2s`); the second warm call dropped to **`319 ms`** end-to-end.
+- **Zero output tokens:** Both calls returned calibrated probabilities and a typed routing choice with `0` output tokens.
 
 ## Quickstart
 
